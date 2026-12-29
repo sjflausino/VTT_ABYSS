@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200" width="1600" height="1200">
+  <defs>
+    <radialGradient id="seaVignette" cx="50%" cy="50%" r="72%">
+      <stop offset="55%" stop-color="#000000" stop-opacity="0" />
+      <stop offset="100%" stop-color="#030506" stop-opacity="0.92" />
+    </radialGradient>
+    <radialGradient id="islandGrad" cx="50%" cy="52%" r="48%">
+      <stop offset="0%" stop-color="#1b261e" />
+      <stop offset="70%" stop-color="#141d17" />
+      <stop offset="100%" stop-color="#0e1511" />
+    </radialGradient>
+    <radialGradient id="windowGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.55" />
+      <stop offset="50%" stop-color="#d97706" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#d97706" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="waves" width="80" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 0 20 Q 20 12 40 20 T 80 20" fill="none" stroke="#122329" stroke-width="1.2" opacity="0.65" />
+      <path d="M 20 35 Q 40 28 60 35 T 100 35" fill="none" stroke="#0f1d22" stroke-width="1" opacity="0.5" />
+    </pattern>
+  </defs>
+
+  <!-- Oceano Atlântico Noturno (Lua Nova & Tempestade) -->
+  <rect width="1600" height="1200" fill="#081115" />
+  <rect width="1600" height="1200" fill="url(#waves)" />
+
+  <!-- Moldura Cartográfica Anos 1920 -->
+  <rect x="36" y="36" width="1528" height="1128" fill="none" stroke="#26382d" stroke-width="3.5" />
+  <rect x="44" y="44" width="1512" height="1112" fill="none" stroke="#17231c" stroke-width="1.5" />
+
+  <!-- Banco de Areia & Destroços Metálicos Submersos (Norte) -->
+  <ellipse cx="710" cy="118" rx="95" ry="34" fill="#102024" stroke="#223b3f" stroke-width="1.5" stroke-dasharray="5,4" />
+  <path d="M 675 112 L 705 102 L 728 122 L 692 128 Z" fill="#1c2526" stroke="#53686a" stroke-width="2" />
+  <path d="M 720 105 L 748 114 L 735 127" fill="none" stroke="#647c7e" stroke-width="2.5" />
+  <text x="710" y="76" font-family="'Courier New', monospace" font-size="11" fill="#7fa3a8" text-anchor="middle">DESTROÇOS SUBMERSOS (BANCO DE AREIA)</text>
+
+  <!-- Bote Salva-Vidas do SS Essex County chegando ao Norte -->
+  <g transform="translate(865, 118) rotate(22)">
+    <path d="M -28 0 Q 0 -16 28 0 Q 0 16 -28 0 Z" fill="#2b2118" stroke="#8c6d46" stroke-width="2" />
+    <line x1="-8" y1="-18" x2="-8" y2="18" stroke="#8c6d46" stroke-width="1.8" />
+    <line x1="8" y1="-18" x2="8" y2="18" stroke="#8c6d46" stroke-width="1.8" />
+  </g>
+  <text x="955" y="105" font-family="'Courier New', monospace" font-size="10" fill="#b89f72">BOTE SALVA-VIDAS</text>
+
+  <!-- Anéis de Espuma e Arrebentação ao Redor da Ilha -->
+  <path d="M 790 220 C 960 215, 1135 310, 1180 470 C 1225 630, 1175 845, 1025 935 C 895 1010, 700 1005, 570 930 C 425 845, 385 650, 430 480 C 475 315, 625 225, 790 220 Z"
+        fill="none" stroke="#1b353d" stroke-width="12" opacity="0.45" />
+  <path d="M 790 238 C 945 234, 1110 322, 1152 475 C 1195 628, 1148 828, 1008 912 C 885 985, 710 980, 585 908 C 448 828, 412 642, 452 485 C 495 328, 635 242, 790 238 Z"
+        fill="url(#islandGrad)" stroke="#3d5645" stroke-width="4" />
+
+  <!-- Escarpas Rochosas da Costa -->
+  <path d="M 520 340 L 545 355 L 530 375 M 1065 360 L 1040 380 L 1060 400 M 465 650 L 490 665 L 475 690 M 1125 660 L 1098 675 L 1115 700"
+        fill="none" stroke="#2c3e32" stroke-width="2" />
+
+  <!-- (9) CAIS DO NORTE -->
+  <g transform="translate(772, 158)">
+    <rect x="0" y="0" width="36" height="90" fill="#231c14" stroke="#6e5a42" stroke-width="2" />
+    <line x1="0" y1="15" x2="36" y2="15" stroke="#4a3c2c" stroke-width="1.5" />
+    <line x1="0" y1="30" x2="36" y2="30" stroke="#4a3c2c" stroke-width="1.5" />
+    <line x1="0" y1="45" x2="36" y2="45" stroke="#4a3c2c" stroke-width="1.5" />
+    <line x1="0" y1="60" x2="36" y2="60" stroke="#4a3c2c" stroke-width="1.5" />
+    <line x1="0" y1="75" x2="36" y2="75" stroke="#4a3c2c" stroke-width="1.5" />
+    <circle cx="-22" cy="30" r="13" fill="#121a15" stroke="#86a68f" stroke-width="1.5" />
+    <text x="-22" y="35" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#d0d8d2" text-anchor="middle">9</text>
+  </g>
+  <text x="875" y="192" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#a8b8ad">CAIS DO NORTE</text>
+
+  <!-- TRILHAS DA ILHA -->
+  <!-- Trilha Norte até Cabana -->
+  <path d="M 790 248 Q 795 315 790 385" fill="none" stroke="#2d281e" stroke-width="18" stroke-linecap="round" />
+  <path d="M 790 248 Q 795 315 790 385" fill="none" stroke="#4d4433" stroke-width="2" stroke-dasharray="6,6" />
+  <!-- Trilha contornando o Farol a Leste até o Cais do Sul -->
+  <path d="M 790 385 Q 885 405 900 520 Q 912 630 850 720 Q 800 810 790 965" fill="none" stroke="#2d281e" stroke-width="16" stroke-linecap="round" />
+  <path d="M 790 385 Q 885 405 900 520 Q 912 630 850 720 Q 800 810 790 965" fill="none" stroke="#4d4433" stroke-width="2" stroke-dasharray="5,6" />
+  <!-- Ramificação para Porta da Cozinha e Galpões -->
+  <path d="M 892 490 L 842 495 M 860 645 Q 770 675 700 630" fill="none" stroke="#2d281e" stroke-width="12" stroke-linecap="round" />
+
+  <!-- Brilho Amarelo Convidativo na Janela Esquerda da Cabana -->
+  <circle cx="825" cy="402" r="55" fill="url(#windowGlow)" />
+
+  <!-- Pegadas na Lama em frente à Cabana -->
+  <circle cx="795" cy="372" r="2.5" fill="#7c6848" />
+  <circle cx="804" cy="364" r="2.5" fill="#7c6848" />
+  <circle cx="815" cy="358" r="2.5" fill="#7c6848" />
+  <circle cx="828" cy="355" r="2.5" fill="#7c6848" />
+
+  <!-- (3) CABANA DO FAROL -->
+  <rect x="742" y="395" width="96" height="125" fill="#18221c" stroke="#637d6b" stroke-width="3.5" />
+  <line x1="790" y1="395" x2="790" y2="520" stroke="#2d3e33" stroke-width="2" />
+  <!-- Luz na Janela do Escritório -->
+  <rect x="808" y="393" width="18" height="6" fill="#f59e0b" />
+  <circle cx="790" cy="445" r="13" fill="#121a15" stroke="#86a68f" stroke-width="1.5" />
+  <text x="790" y="450" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#d0d8d2" text-anchor="middle">3</text>
+
+  <!-- (2) TORRE DO FAROL (Apagado!) -->
+  <circle cx="790" cy="572" r="56" fill="#131a16" stroke="#7a9482" stroke-width="5" />
+  <circle cx="790" cy="572" r="36" fill="#0d1310" stroke="#475c4e" stroke-width="2" stroke-dasharray="6,4" />
+  <circle cx="790" cy="572" r="14" fill="#1b241e" stroke="#e05555" stroke-width="1.8" />
+  <text x="790" y="577" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#f08080" text-anchor="middle">2</text>
+
+  <!-- (6) CASA DO GERADOR (Teto danificado) -->
+  <rect x="748" y="646" width="42" height="34" fill="#1a221d" stroke="#5a7563" stroke-width="2" />
+  <circle cx="769" cy="663" r="11" fill="#121a15" stroke="#86a68f" stroke-width="1.5" />
+  <text x="769" y="668" font-family="Georgia, serif" font-size="12" font-weight="bold" fill="#d0d8d2" text-anchor="middle">6</text>
+
+  <!-- (7) OFICINA (Galpão Maior a Oeste) -->
+  <rect x="676" y="610" width="56" height="44" fill="#1a221d" stroke="#5a7563" stroke-width="2" />
+  <circle cx="704" cy="632" r="11" fill="#121a15" stroke="#86a68f" stroke-width="1.5" />
+  <text x="704" y="637" font-family="Georgia, serif" font-size="12" font-weight="bold" fill="#d0d8d2" text-anchor="middle">7</text>
+
+  <!-- (4) CHUVEIRO EXTERNO & (5) BANHEIRO -->
+  <rect x="862" y="596" width="30" height="28" fill="#1a221d" stroke="#5a7563" stroke-width="1.8" />
+  <circle cx="877" cy="610" r="10" fill="#121a15" stroke="#86a68f" stroke-width="1.3" />
+  <text x="877" y="614" font-family="Georgia, serif" font-size="11" font-weight="bold" fill="#d0d8d2" text-anchor="middle">4</text>
+
+  <rect x="845" y="655" width="28" height="26" fill="#1a221d" stroke="#5a7563" stroke-width="1.8" />
+  <circle cx="859" cy="668" r="10" fill="#121a15" stroke="#86a68f" stroke-width="1.3" />
+  <text x="859" y="672" font-family="Georgia, serif" font-size="11" font-weight="bold" fill="#d0d8d2" text-anchor="middle">5</text>
+
+  <!-- (8) MATAGAL DENSO (Leste e Oeste/Sul) -->
+  <!-- Bosque Leste -->
+  <path d="M 920 350 C 1020 350, 1100 450, 1085 600 C 1075 720, 995 835, 875 855 C 855 780, 920 680, 925 560 C 930 460, 895 395, 920 350 Z"
+        fill="#0f1c13" stroke="#2d4a36" stroke-width="3" opacity="0.92" />
+  <!-- Bosque Oeste -->
+  <path d="M 650 675 C 540 650, 480 735, 540 835 C 595 915, 705 915, 755 865 C 765 785, 715 700, 650 675 Z"
+        fill="#0f1c13" stroke="#2d4a36" stroke-width="3" opacity="0.92" />
+
+  <!-- Marcadores (8) Matagal -->
+  <circle cx="995" cy="625" r="14" fill="#121a15" stroke="#86a68f" stroke-width="1.5" />
+  <text x="995" y="630" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#d0d8d2" text-anchor="middle">8</text>
+
+  <circle cx="645" cy="790" r="14" fill="#121a15" stroke="#86a68f" stroke-width="1.5" />
+  <text x="645" y="795" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#d0d8d2" text-anchor="middle">8</text>
+
+  <!-- (1) CAIS DO SUL & BARCO A REMO AMARELO -->
+  <g transform="translate(772, 958)">
+    <rect x="0" y="0" width="36" height="92" fill="#231c14" stroke="#6e5a42" stroke-width="2" />
+    <line x1="0" y1="18" x2="36" y2="18" stroke="#4a3c2c" stroke-width="1.5" />
+    <line x1="0" y1="36" x2="36" y2="36" stroke="#4a3c2c" stroke-width="1.5" />
+    <line x1="0" y1="54" x2="36" y2="54" stroke="#4a3c2c" stroke-width="1.5" />
+    <line x1="0" y1="72" x2="36" y2="72" stroke="#4a3c2c" stroke-width="1.5" />
+    <circle cx="-24" cy="48" r="13" fill="#121a15" stroke="#86a68f" stroke-width="1.5" />
+    <text x="-24" y="53" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#d0d8d2" text-anchor="middle">1</text>
+    <!-- Barco Amarelo Amarrado -->
+    <g transform="translate(58, 56) rotate(35)">
+      <path d="M -24 0 Q 0 -13 24 0 Q 0 13 -24 0 Z" fill="#85681a" stroke="#eab308" stroke-width="2" />
+    </g>
+  </g>
+  <text x="895" y="1038" font-family="Georgia, serif" font-size="12" fill="#d4af37">CAIS DO SUL (BARCO AMARELO)</text>
+  <text x="790" y="1125" font-family="'Courier New', monospace" font-size="12" fill="#6b858a" text-anchor="middle">▼ CONTINENTE (FOLLY POINT) • APROX. 600 METROS ▼</text>
+
+  <!-- Cartouche / Título do Mapa (Canto Superior Esquerdo) -->
+  <g transform="translate(75, 75)">
+    <rect x="0" y="0" width="420" height="104" fill="#0f1713" stroke="#3d5645" stroke-width="2" rx="4" />
+    <text x="22" y="34" font-family="Georgia, serif" font-size="22" font-weight="bold" fill="#d0d8d2" letter-spacing="2">BEACON ISLAND</text>
+    <text x="22" y="58" font-family="'Courier New', monospace" font-size="12" fill="#86a68f">FOLLY POINT • ROCKPORT, MASS. (12 ABR 1926)</text>
+    <text x="22" y="80" font-family="'Courier New', monospace" font-size="11" fill="#5e7866">20:15 • Noite de Lua Nova • Tempestade em Formação</text>
+  </g>
+
+  <!-- Legenda Oficial da Ilha (Canto Inferior Direito) -->
+  <g transform="translate(1195, 760)">
+    <rect x="0" y="0" width="325" height="335" fill="#0f1713" stroke="#3d5645" stroke-width="2" rx="4" opacity="0.95" />
+    <text x="162" y="32" font-family="Georgia, serif" font-size="16" font-weight="bold" fill="#d0d8d2" text-anchor="middle" letter-spacing="1">LEGENDA — BEACON ISLAND</text>
+    <line x1="20" y1="45" x2="305" y2="45" stroke="#26382d" stroke-width="1.5" />
+    <g font-family="Georgia, serif" font-size="14" fill="#a8b8ad">
+      <text x="28" y="76">1. Cais do Sul (Barco Amarelo)</text>
+      <text x="28" y="106">2. Torre do Farol (Apagado)</text>
+      <text x="28" y="136">3. Cabana do Farol (Luz Acesa)</text>
+      <text x="28" y="166">4. Chuveiro Externo Rústico</text>
+      <text x="28" y="196">5. Quartinho de Banheiro</text>
+      <text x="28" y="226">6. Casa do Gerador (Zumbido)</text>
+      <text x="28" y="256">7. Oficina e Ferramentas</text>
+      <text x="28" y="286">8. Matagal Denso da Ilha</text>
+      <text x="28" y="316">9. Cais do Norte (Desembarque)</text>
+    </g>
+  </g>
+
+  <!-- Rosa dos Ventos -->
+  <g transform="translate(1435, 155)">
+    <circle cx="0" cy="0" r="46" fill="none" stroke="#2d4235" stroke-width="1.5" stroke-dasharray="3,3" />
+    <polygon points="0,-46 8,-10 0,0 -8,-10" fill="#86a68f" />
+    <polygon points="0,46 6,10 0,0 -6,10" fill="#2d4235" />
+    <polygon points="46,0 10,6 0,0 10,-6" fill="#2d4235" />
+    <polygon points="-46,0 -10,6 0,0 -10,-6" fill="#2d4235" />
+    <text x="0" y="-54" font-family="Georgia, serif" font-size="14" font-weight="bold" fill="#86a68f" text-anchor="middle">N</text>
+    <text x="0" y="64" font-family="Georgia, serif" font-size="12" fill="#4f6b58" text-anchor="middle">S</text>
+    <text x="58" y="4" font-family="Georgia, serif" font-size="12" fill="#4f6b58" text-anchor="middle">L</text>
+    <text x="-58" y="4" font-family="Georgia, serif" font-size="12" fill="#4f6b58" text-anchor="middle">O</text>
+  </g>
+
+  <rect width="1600" height="1200" fill="url(#seaVignette)" pointer-events="none" />
+</svg>

@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200" width="1600" height="1200">
+  <defs>
+    <!-- Filtro de envelhecimento tipo pergaminho/blueprint noir -->
+    <radialGradient id="vignette" cx="50%" cy="50%" r="70%">
+      <stop offset="60%" stop-color="#000000" stop-opacity="0" />
+      <stop offset="100%" stop-color="#050706" stop-opacity="0.85" />
+    </radialGradient>
+    <pattern id="wood-pattern" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 0 10 L 40 10 M 0 20 L 40 20 M 0 30 L 40 30 M 0 40 L 40 40" stroke="#18221b" stroke-width="1" />
+      <path d="M 10 0 L 10 10 M 30 10 L 30 20 M 15 20 L 15 30 M 35 30 L 35 40" stroke="#18221b" stroke-width="1" />
+    </pattern>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="0" stdDeviation="6" flood-color="#86a68f" flood-opacity="0.4"/>
+    </filter>
+  </defs>
+
+  <!-- Fundo escuro texturizado estilo planta arquitetônica antiga -->
+  <rect width="1600" height="1200" fill="#0d1310" />
+  <rect width="1600" height="1200" fill="url(#wood-pattern)" opacity="0.6" />
+
+  <!-- Margens da prancha arquitetônica -->
+  <rect x="50" y="50" width="1500" height="1100" fill="none" stroke="#2a3d31" stroke-width="3" />
+  <rect x="58" y="58" width="1484" height="1084" fill="none" stroke="#1a251e" stroke-width="1" />
+
+  <!-- Carimbo e Título Arquitetônico dos Anos 1920 -->
+  <g transform="translate(100, 90)">
+    <rect x="0" y="0" width="450" height="95" fill="#121a15" stroke="#3d5645" stroke-width="2" rx="4"/>
+    <text x="20" y="30" font-family="Georgia, serif" font-size="20" font-weight="bold" fill="#d0d8d2" letter-spacing="2">THE CORBITT HOUSE</text>
+    <text x="20" y="52" font-family="'Courier New', monospace" font-size="12" fill="#86a68f">ARCHITECTURAL BLUEPRINT • BOSTON, MASS. - 1920</text>
+    <text x="20" y="72" font-family="'Courier New', monospace" font-size="11" fill="#5a7062">Ground Floor Survey • Scale: 1 cell = 5 feet</text>
+  </g>
+
+  <!-- Bússola / Rosa dos Ventos Vintage -->
+  <g transform="translate(1440, 160)">
+    <circle cx="0" cy="0" r="45" fill="none" stroke="#2d4235" stroke-width="1.5" stroke-dasharray="3,3" />
+    <path d="M 0 -45 L 8 -10 L 0 0 L -8 -10 Z" fill="#86a68f" />
+    <path d="M 0 45 L 6 10 L 0 0 L -6 10 Z" fill="#2d4235" />
+    <path d="M 45 0 L 10 6 L 0 0 L 10 -6 Z" fill="#2d4235" />
+    <path d="M -45 0 L -10 6 L 0 0 L -10 -6 Z" fill="#2d4235" />
+    <text x="0" y="-52" font-family="Georgia, serif" font-size="14" font-weight="bold" fill="#86a68f" text-anchor="middle">N</text>
+  </g>
+
+  <!-- ESTRUTURA DA CASA (Paredes externas grossas) -->
+  <!-- Base e cômodos -->
+  <!-- Parede Externa -->
+  <rect x="250" y="240" width="1100" height="820" fill="#141c17" stroke="#4d6b57" stroke-width="10" />
+
+  <!-- DIVISÕES DE CÔMODOS (Paredes Internas) -->
+  <!-- Corredor central e hall de entrada -->
+  <line x1="250" y1="620" x2="1350" y2="620" stroke="#3b5242" stroke-width="6" />
+  <line x1="680" y1="240" x2="680" y2="620" stroke="#3b5242" stroke-width="6" />
+  <line x1="980" y1="240" x2="980" y2="620" stroke="#3b5242" stroke-width="6" />
+  <line x1="680" y1="620" x2="680" y2="1060" stroke="#3b5242" stroke-width="6" />
+  <line x1="1020" y1="620" x2="1020" y2="1060" stroke="#3b5242" stroke-width="6" />
+
+  <!-- PORTAS (Vãos nas paredes) -->
+  <!-- Entrada Frontal -->
+  <rect x="780" y="1054" width="80" height="12" fill="#141c17" />
+  <path d="M 780 1060 A 80 80 0 0 1 860 980" fill="none" stroke="#86a68f" stroke-width="2" stroke-dasharray="4,3"/>
+  <line x1="780" y1="1060" x2="860" y2="1060" stroke="#86a68f" stroke-width="3" />
+
+  <!-- Portas Internas -->
+  <!-- Sala de Estar -->
+  <rect x="674" y="400" width="12" height="60" fill="#141c17" />
+  <path d="M 680 400 A 60 60 0 0 1 740 460" fill="none" stroke="#86a68f" stroke-width="1.5" stroke-dasharray="3,3" />
+
+  <!-- Sala de Jantar -->
+  <rect x="974" y="400" width="12" height="60" fill="#141c17" />
+  <path d="M 980 400 A 60 60 0 0 0 920 460" fill="none" stroke="#86a68f" stroke-width="1.5" stroke-dasharray="3,3" />
+
+  <!-- Cozinha -->
+  <rect x="674" y="780" width="12" height="60" fill="#141c17" />
+  <!-- Quarto Traseiro / Acesso ao Porão -->
+  <rect x="1014" y="780" width="12" height="60" fill="#141c17" />
+
+  <!-- MOBÍLIA E DETALHES DE INVESTIGAÇÃO -->
+  <!-- Lareira Sala de Estar -->
+  <rect x="254" y="380" width="30" height="100" fill="#202c24" stroke="#5a7a65" stroke-width="2" />
+  <!-- Mesa de Centro / Tapete -->
+  <ellipse cx="460" cy="430" rx="90" ry="60" fill="none" stroke="#2d4033" stroke-width="2" stroke-dasharray="5,5" />
+  <rect x="420" y="400" width="80" height="60" fill="#1e2922" stroke="#445e4d" stroke-width="1.5" rx="4" />
+
+  <!-- Sala de Jantar: Grande Mesa Oval -->
+  <ellipse cx="830" cy="430" rx="80" ry="110" fill="#1e2922" stroke="#445e4d" stroke-width="2" />
+  <!-- Cadeiras -->
+  <circle cx="830" cy="300" r="10" fill="#25362b" stroke="#445e4d" stroke-width="1"/>
+  <circle cx="830" cy="560" r="10" fill="#25362b" stroke="#445e4d" stroke-width="1"/>
+  <circle cx="735" cy="400" r="10" fill="#25362b" stroke="#445e4d" stroke-width="1"/>
+  <circle cx="735" cy="460" r="10" fill="#25362b" stroke="#445e4d" stroke-width="1"/>
+  <circle cx="925" cy="400" r="10" fill="#25362b" stroke="#445e4d" stroke-width="1"/>
+  <circle cx="925" cy="460" r="10" fill="#25362b" stroke="#445e4d" stroke-width="1"/>
+
+  <!-- Biblioteca / Escritório de Walter Corbitt -->
+  <rect x="1100" y="244" width="240" height="25" fill="#223026" stroke="#5a7a65" stroke-width="1.5" />
+  <rect x="1320" y="270" width="25" height="180" fill="#223026" stroke="#5a7a65" stroke-width="1.5" />
+  <rect x="1140" y="380" width="100" height="60" fill="#1e2922" stroke="#445e4d" stroke-width="2" rx="3" />
+
+  <!-- Escadas para o Porão (Sombrias com degraus) -->
+  <g transform="translate(1080, 720)">
+    <rect x="0" y="0" width="180" height="240" fill="#0f1612" stroke="#5a7a65" stroke-width="2" />
+    <!-- Degraus -->
+    <line x1="0" y1="30" x2="180" y2="30" stroke="#3b5242" stroke-width="2" />
+    <line x1="0" y1="60" x2="180" y2="60" stroke="#3b5242" stroke-width="2" />
+    <line x1="0" y1="90" x2="180" y2="90" stroke="#3b5242" stroke-width="2" />
+    <line x1="0" y1="120" x2="180" y2="120" stroke="#3b5242" stroke-width="2" />
+    <line x1="0" y1="150" x2="180" y2="150" stroke="#3b5242" stroke-width="2" />
+    <line x1="0" y1="180" x2="180" y2="180" stroke="#3b5242" stroke-width="2" />
+    <line x1="0" y1="210" x2="180" y2="210" stroke="#3b5242" stroke-width="2" />
+    <text x="90" y="125" font-family="Georgia, serif" font-size="14" font-weight="bold" fill="#e05555" text-anchor="middle" letter-spacing="1">STAIRS TO BASEMENT ▼</text>
+  </g>
+
+  <!-- Cozinha e Fogão de Ferro Fundido -->
+  <rect x="254" y="660" width="70" height="140" fill="#1a251e" stroke="#3f5947" stroke-width="2" />
+  <circle cx="289" cy="700" r="16" fill="#141c17" stroke="#5a7a65" stroke-width="1.5" />
+  <circle cx="289" cy="760" r="16" fill="#141c17" stroke="#5a7a65" stroke-width="1.5" />
+
+  <!-- RÓTULOS DOS CÔMODOS -->
+  <text x="460" y="320" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#86a68f" text-anchor="middle" letter-spacing="1">PARLOR (SALA DE ESTAR)</text>
+  <text x="830" y="290" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#86a68f" text-anchor="middle" letter-spacing="1">DINING ROOM</text>
+  <text x="1190" y="320" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#86a68f" text-anchor="middle" letter-spacing="1">STUDY / LIBRARY</text>
+  <text x="460" y="850" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#86a68f" text-anchor="middle" letter-spacing="1">KITCHEN &amp; PANTRY</text>
+  <text x="850" y="850" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#86a68f" text-anchor="middle" letter-spacing="1">CENTRAL CORRIDOR</text>
+  <text x="850" y="1030" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#a6b1a8" text-anchor="middle">▲ MAIN ENTRANCE</text>
+
+  <!-- NOTAS SANGRENTAS / ANOTAÇÃO DE OCULTISMO -->
+  <g transform="translate(1120, 520)">
+    <circle cx="0" cy="0" r="28" fill="#1b241e" stroke="#683434" stroke-width="1.5" />
+    <text x="0" y="5" font-family="Georgia, serif" font-size="11" font-weight="bold" fill="#d9534f" text-anchor="middle">(!) CLUE</text>
+  </g>
+
+  <!-- Vinheta atmosférica nas bordas -->
+  <rect width="1600" height="1200" fill="url(#vignette)" pointer-events="none" />
+</svg>

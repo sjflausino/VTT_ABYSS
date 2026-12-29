@@ -1,0 +1,70 @@
+# Dependências
+node_modules/
+package-lock.json
+.npm
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Builds, Caches e Empacotamento (Vite, TypeScript & Electron)
+dist/
+dist-ssr/
+dist-electron/
+out/
+release/
+build/
+.vite/
+.cache/
+*.tsbuildinfo
+*.blockmap
+
+# Banco de Dados SQLite & Mesas Locais (Não comitar campanhas locais!)
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+abyssal.db
+worlds/
+
+# Uploads Dinâmicos de Sessão (Mapas, Avatares e Handouts Locais)
+public/uploads/*
+!public/uploads/.gitkeep
+backups/
+exports/
+
+# Variáveis de Ambiente e Segredos
+.env
+.env.*
+!.env.example
+
+# Testes Automatizados & Relatórios (Vitest / Playwright)
+coverage/
+playwright-report/
+test-results/
+blob-report/
+playwright/.cache/
+
+# Logs e Arquivos Temporários de Runtime
+logs/
+*.log
+*.pid
+*.seed
+*.pid.lock
+
+# Arquivos de Sistema Operacional
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Editores e IDEs
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
