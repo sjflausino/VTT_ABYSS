@@ -77,3 +77,4 @@ Toda a especificação detalhada do projeto está organizada em [`/docs`](./docs
 * **[Validação & Roadmap de Produto (`docs/PRODUTO_ROADMAP.md`)](./docs/PRODUTO_ROADMAP.md):** Pesquisa e validação com mestres, benchmarking competitivo, diretrizes de UX, evolução V1.0 → V2.0 e estratégia de monetização.
 * **[Melhorias Técnicas & Plano de Implementação (`docs/MELHORIAS.md`)](./docs/MELHORIAS.md):** Diagnóstico de segurança (P0), refatoração arquitetural, suíte de testes (QA) e plano técnico para UX *Clean Canvas*, Chat de IA embutido, *Fog of War* e áudio por cena.
 * **[Guia do Servidor MCP (`mcp/README.md`)](./mcp/README.md):** Configuração de clientes MCP, variáveis de ambiente, *tools*, *resources* e *prompts*.
+# VTT_ABYSS
